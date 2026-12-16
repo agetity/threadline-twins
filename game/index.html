@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threadline Twins: each find threads a clue to the nearest hidden twin, snaps on a miss — 14 scenes, 84 differences, 6 change types, 18 feats, 4 modes</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1020; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Threadline Twins spot the difference game: click either twin panel to mark one of 6 differences; each find threads a golden clue toward the nearest hidden difference, following it earns +150, a wrong click snaps the thread and costs 5 seconds"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./js/game-main.js"></script>
+</body>
+</html>
